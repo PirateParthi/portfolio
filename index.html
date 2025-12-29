@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>M Parthiban | Portfolio</title>
+
+  <!-- Boxicons -->
+  <link href="https://cdn.jsdelivr.net/npm/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Segoe UI', sans-serif;
+    }
+
+    body{
+      background:#f4f6f8;
+      color:#333;
+    }
+
+    /* ===== HEADER ===== */
+    header{
+      background:#111;
+      color:#fff;
+      padding:15px 30px;
+      position:fixed;
+      width:100%;
+      top:0;
+      z-index:1000;
+    }
+
+    nav{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+    }
+
+    .logo{
+      font-size:22px;
+      font-weight:bold;
+    }
+
+    .right-nav{
+      display:flex;
+      align-items:center;
+      gap:15px;
+    }
+
+    .nav-links{
+      display:flex;
+      gap:20px;
+    }
+
+    .nav-links a{
+      color:#fff;
+      text-decoration:none;
+      font-size:16px;
+    }
+
+    .menu{
+      display:none;
+      font-size:26px;
+      cursor:pointer;
+    }
+
+    /* ===== PROFILE PIC ===== */
+    .profile-pic img{
+      width:48px;
+      height:48px;
+      border-radius:50%;
+      object-fit:cover;
+      border:2px solid #fff;
+      box-shadow:0 6px 15px rgba(0,0,0,0.6);
+      transition:0.3s ease;
+    }
+
+    .profile-pic img:hover{
+      transform:scale(1.1);
+      box-shadow:0 10px 25px rgba(0,0,0,0.8);
+    }
+
+    /* ===== SECTIONS ===== */
+    section{
+      padding:100px 20px;
+      max-width:1000px;
+      margin:auto;
+    }
+
+    h2{
+      text-align:center;
+      margin-bottom:25px;
+      color:#111;
+    }
+
+    p{
+      line-height:1.6;
+    }
+
+    /* ===== HOME ===== */
+    .home{
+      min-height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      text-align:center;
+    }
+
+    .home h1{
+      font-size:40px;
+    }
+
+    .home span{
+      color:#007bff;
+    }
+
+    .home p{
+      margin:15px 0;
+      font-size:18px;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:10px 25px;
+      background:#007bff;
+      color:#fff;
+      text-decoration:none;
+      border-radius:5px;
+    }
+
+    /* ===== SKILLS ===== */
+    .box-grid{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+      gap:20px;
+    }
+
+    .box{
+      background:#fff;
+      padding:20px;
+      border-radius:8px;
+      box-shadow:0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    .box h3{
+      margin-bottom:10px;
+      color:#007bff;
+    }
+
+    /* ===== PROJECTS ===== */
+    .projects{
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+      gap:20px;
+    }
+
+    .project{
+      background:#fff;
+      padding:15px;
+      border-radius:8px;
+      box-shadow:0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    /* ===== CONTACT ===== */
+    .contact p{
+      text-align:center;
+      font-size:18px;
+    }
+
+    /* ===== FOOTER ===== */
+    footer{
+      background:#111;
+      color:#fff;
+      text-align:center;
+      padding:15px;
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media(max-width:768px){
+      .nav-links{
+        display:none;
+        flex-direction:column;
+        background:#111;
+        position:absolute;
+        top:65px;
+        right:20px;
+        padding:15px;
+        border-radius:8px;
+      }
+
+      .nav-links.show{
+        display:flex;
+      }
+
+      .menu{
+        display:block;
+      }
+
+      .home h1{
+        font-size:30px;
+      }
+
+      .profile-pic img{
+        width:40px;
+        height:40px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <nav>
+    <div class="logo">Parthiban</div>
+
+    <div class="right-nav">
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="profile-pic">
+        <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="Profile">
+      </div>
+
+      <div class="menu" onclick="toggleMenu()">
+        <i class='bx bx-menu'></i>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<section class="home" id="home">
+  <div>
+    <h1>Hi, I'm <span>M Parthiban</span></h1>
+    <p>CSE Final Year Student | Frontend & Full Stack Developer</p>
+    <a href="#contact" class="btn">Hire Me</a>
+  </div>
+</section>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p style="text-align:center;">
+    I'm a Computer Science Engineering final year student.  
+    I have a strong interest in creating websites, frontend design,  
+    and full stack development. I enjoy building clean and responsive web applications.
+  </p>
+</section>
+
+<section id="skills">
+  <h2>Skills & Tools</h2>
+
+  <div class="box-grid">
+    <div class="box">
+      <h3>Programming</h3>
+      <p>Java</p>
+    </div>
+
+    <div class="box">
+      <h3>Web Development</h3>
+      <p>HTML, CSS, JavaScript</p>
+    </div>
+
+    <div class="box">
+      <h3>Frameworks</h3>
+      <p>Bootstrap</p>
+    </div>
+
+    <div class="box">
+      <h3>Tools</h3>
+      <p>Eclipse, MS Word Tools</p>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+
+  <div class="projects">
+    <div class="project">
+      <h3>Simple Online Calculator</h3>
+      <p>A basic calculator developed using HTML, CSS and JavaScript.</p>
+    </div>
+
+    <div class="project">
+      <h3>Movie Ticket Booking System</h3>
+      <p>A web-based system for booking movie tickets.</p>
+    </div>
+
+    <div class="project">
+      <h3>Tic Tac Toe Game</h3>
+      <p>An interactive game built using JavaScript.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact</h2>
+  <p>Email: parthiban@gmail.com</p>
+</section>
+
+<footer>
+  <p>© 2025 M Parthiban | Portfolio</p>
+</footer>
+
+<script>
+  function toggleMenu(){
+    document.getElementById("navLinks").classList.toggle("show");
+  }
+</script>
+
+</body>
+</html>
